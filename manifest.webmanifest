@@ -1,0 +1,9 @@
+{
+  "name": "I AM HERE – Visual Beacon",
+  "short_name": "I AM HERE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "A simple colour-pattern beacon to help friends find each other in a crowd."
+}
